@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laundry Lux</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#f5f7fa;
+  color:#333;
+}
+
+header{
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('https://lh3.googleusercontent.com/p/AF1QipPz6bG1bZLCySiM9dyu2FgURPAuUEYA6nfADcrE=w1200-h800');
+  background-size:cover;
+  background-position:center;
+  background-size:cover;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+}
+
+header h1{
+  font-size:4rem;
+  letter-spacing:2px;
+}
+
+header p{
+  margin:15px 0;
+  font-size:1.2rem;
+}
+
+.btn{
+  padding:12px 30px;
+  border:none;
+  background:#00bcd4;
+  color:white;
+  font-size:1rem;
+  border-radius:30px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#0097a7;
+}
+
+section{
+  padding:60px 10%;
+}
+
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card h3{
+  margin-bottom:10px;
+}
+
+.pricing{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.price-box{
+  background:#00bcd4;
+  color:white;
+  padding:30px;
+  border-radius:20px;
+  width:250px;
+  text-align:center;
+}
+
+.price-box h2{
+  margin:10px 0;
+}
+
+.contact{
+  text-align:center;
+}
+
+footer{
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Laundry Lux</h1>
+  <h2>We keeps clothes clean</h2>
+  <p>Premium Laundry & Dry Cleaning Service</p>
+  <button class="btn" onclick="scrollToSection()">Book Now</button>
+</header>
+
+<section>
+  <h2 style="text-align:center;margin-bottom:30px;">Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Wash & Fold</h3>
+      <p>Clean, fresh, and neatly folded clothes.</p>
+    </div>
+    <div class="card">
+      <h3>Dry Cleaning</h3>
+      <p>Professional cleaning for delicate fabrics.</p>
+    </div>
+    <div class="card">
+      <h3>Ironing</h3>
+      <p>Crisp and wrinkle-free clothes.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 style="text-align:center;margin-bottom:30px;">Pricing</h2>
+  <div class="pricing">
+    <div class="price-box">
+      <h3>Basic</h3>
+      <h2>₹99</h2>
+      <p>Wash & Fold</p>
+    </div>
+    <div class="price-box">
+      <h3>Standard</h3>
+      <h2>₹199</h2>
+      <p>Wash + Iron</p>
+    </div>
+    <div class="price-box">
+      <h3>Premium</h3>
+      <h2>₹299</h2>
+      <p>Dry Clean + Iron</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>Call: +91 xxxx xxxx</p>
+  <p>Email: laundrylux@email.com</p>
+
+  <div style="margin-top:30px;">
+    <iframe 
+      src="https://www.google.com/maps?q=Laundry+Lux+-+Expert+Fabric+Care&output=embed" 
+      width="100%" 
+      height="300" 
+      style="border:0;border-radius:15px;" 
+      allowfullscreen="" 
+      loading="lazy">
+    </iframe>
+
+    <div style="margin-top:15px;">
+      <a href="https://www.google.com/maps/place/Laundry+Lux+-+Expert+Fabric+Care/@10.9422879,76.145077" target="_blank">
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Laundry Lux. All Rights Reserved.</p>
+</footer>
+
+<script>
+function scrollToSection(){
+  document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
